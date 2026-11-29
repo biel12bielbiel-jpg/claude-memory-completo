@@ -1,0 +1,17 @@
+{
+  "language": "pt-BR",
+  "directories": [
+    "knowledge",
+    "memory",
+    "documents",
+    "projects"
+  ],
+  "search": {
+    "max_results": 25,
+    "snippet_chars": 500
+  },
+  "privacy": {
+    "do_not_store_secrets": true,
+    "avoid_sensitive_personal_data": true
+  }
+}
